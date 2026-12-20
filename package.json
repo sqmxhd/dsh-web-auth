@@ -1,5 +1,5 @@
 {
-  "name": "dsh-web-startup-auth",
+  "name": "@sqmxhd/dsh-web-auth",
   "version": "0.1.20",
   "description": "DSH remote-aware web-startup replacement + username/password auth plugin: allows --host 0.0.0.0 when paired with the auth plugin",
   "repository": {
@@ -10,6 +10,7 @@
   "bugs": {
     "url": "https://github.com/sqmxhd/dsh-web-auth/issues"
   },
+  "publishConfig": {"access": "public"},
   "type": "module",
   "main": "lib/index.js",
   "types": "lib/types/index.d.ts",

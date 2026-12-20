@@ -10,7 +10,7 @@
 import { defineConfig } from 'tsdown'
 
 /** Bundle id == package name (the loader keys the registration by it). */
-const BUNDLE_ID = 'dsh-web-startup-auth'
+const BUNDLE_ID = '@sqmxhd/dsh-web-auth'
 
 /** Module-table entries this bundle may require at runtime. */
 const EXTERNAL = [

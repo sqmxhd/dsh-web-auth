@@ -1,4 +1,4 @@
-# dsh-web-startup-auth
+# @sqmxhd/dsh-web-auth
 
 [GitHub](https://github.com/sqmxhd/dsh-web-auth) · [Upstream](https://github.com/GDWhisper/dsh-web-startup-auth)
 
@@ -6,9 +6,9 @@
 
 A [DSH (DeepSeek Harness)](https://github.com/deepseek-ai/deepseek-harness) plugin that enables **remote web startup with username/password authentication**.
 
-This fork isolates session cookies by instance. Install from this repository. The npm package with the same name is maintained upstream.
+This fork isolates session cookies by instance. Install with `dsh plugin --profile web add @sqmxhd/dsh-web-auth@latest`. Do not enable both forks together.
 
-![Login](docs/login-page.png)
+![Login](https://raw.githubusercontent.com/sqmxhd/dsh-web-auth/main/docs/login-page.png)
 
 ## Install
 

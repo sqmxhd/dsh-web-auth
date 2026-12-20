@@ -1,16 +1,15 @@
-# dsh-web-startup-auth
+# @sqmxhd/dsh-web-auth
 
 [GitHub](https://github.com/sqmxhd/dsh-web-auth) · [Upstream](https://github.com/GDWhisper/dsh-web-startup-auth)
 
 **中文** | [English](README.en.md)
 
-本地版 `0.1.19` 要求 DSH `>=0.1.7-rc.1`，不设版本上限。新版本通过版本检查不代表已验证运行兼容性。
 
 [DSH（DeepSeek Harness）](https://github.com/deepseek-ai/deepseek-harness)远程 Web 启动 + 用户名/密码认证插件。
 
-本仓库保留上游包名，使用实例独立的会话 Cookie。请从本仓库安装，npm 同名包由上游维护。
+本分支按实例隔离会话 Cookie。通过 npm 安装 `dsh plugin --profile web add @sqmxhd/dsh-web-auth@latest`。请勿与上游版本同时启用。
 
-![Login](docs/login-page.png)
+![Login](https://raw.githubusercontent.com/sqmxhd/dsh-web-auth/main/docs/login-page.png)
 
 ## 安装
 

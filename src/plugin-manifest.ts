@@ -14,7 +14,7 @@
 import { readFileSync } from 'node:fs'
 
 /** The package this module ships in; a manifest naming another package is not ours. */
-const PACKAGE_NAME = 'dsh-web-startup-auth'
+const PACKAGE_NAME = '@sqmxhd/dsh-web-auth'
 
 /** What the about card may show; a field is absent when the manifest lacks it. */
 export interface PluginManifest {

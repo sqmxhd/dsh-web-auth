@@ -70,12 +70,12 @@ describe('repositoryHref', () => {
 describe('parsePluginManifest', () => {
   it('keeps the version and folds the repository', () => {
     expect(parsePluginManifest(JSON.stringify({
-      name: 'dsh-web-startup-auth',
+      name: '@sqmxhd/dsh-web-auth',
       version: '1.2.3',
       repository: { type: 'git', url: 'git+https://github.com/o/r.git' },
     }))).toEqual({ version: '1.2.3', repository: 'https://github.com/o/r' })
     expect(parsePluginManifest(JSON.stringify({
-      name: 'dsh-web-startup-auth',
+      name: '@sqmxhd/dsh-web-auth',
       version: '1.2.3',
       repository: 'github:o/r',
     }))).toEqual({ version: '1.2.3', repository: 'https://github.com/o/r' })
@@ -84,11 +84,11 @@ describe('parsePluginManifest', () => {
   it('omits what the manifest lacks instead of inventing it', () => {
     // Each field stands alone: a partial manifest still yields the other row,
     // and an unusable one yields nothing for the card to render.
-    expect(parsePluginManifest(JSON.stringify({ name: 'dsh-web-startup-auth', version: '1.2.3' })))
+    expect(parsePluginManifest(JSON.stringify({ name: '@sqmxhd/dsh-web-auth', version: '1.2.3' })))
       .toEqual({ version: '1.2.3' })
-    expect(parsePluginManifest(JSON.stringify({ name: 'dsh-web-startup-auth', version: '', repository: 'file:///tmp/r' })))
+    expect(parsePluginManifest(JSON.stringify({ name: '@sqmxhd/dsh-web-auth', version: '', repository: 'file:///tmp/r' })))
       .toEqual({})
-    expect(parsePluginManifest(JSON.stringify({ name: 'dsh-web-startup-auth', version: 42, repository: {} })))
+    expect(parsePluginManifest(JSON.stringify({ name: '@sqmxhd/dsh-web-auth', version: 42, repository: {} })))
       .toEqual({})
   })
 

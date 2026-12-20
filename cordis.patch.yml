@@ -41,10 +41,10 @@
 
 - insert:
     - id: dsh-web-startup-auth
-      name: dsh-web-startup-auth
+      name: '@sqmxhd/dsh-web-auth'
 
     - id: remote-web-startup
-      name: dsh-web-startup-auth/startup
+      name: '@sqmxhd/dsh-web-auth/startup'
 
     - id: web-auth
-      name: dsh-web-startup-auth/auth
+      name: '@sqmxhd/dsh-web-auth/auth'

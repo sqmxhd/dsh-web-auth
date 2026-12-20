@@ -1,6 +1,6 @@
 {
   "name": "dsh-web-startup-auth",
-  "version": "0.1.19",
+  "version": "0.1.20",
   "description": "DSH remote-aware web-startup replacement + username/password auth plugin: allows --host 0.0.0.0 when paired with the auth plugin",
   "repository": {
     "type": "git",
@@ -46,15 +46,15 @@
     "prepack": "npm run typecheck && npm test && npm run build"
   },
   "dependencies": {
-    "@deepseek-ai/dsh-credentials": "^0.3.0-rc.1",
-    "@deepseek-ai/dsh-cmdline": "^0.3.0-rc.1",
-    "@deepseek-ai/dsh-host-webserver": "^0.3.0-rc.1",
+    "@deepseek-ai/dsh-credentials": "*",
+    "@deepseek-ai/dsh-cmdline": "*",
+    "@deepseek-ai/dsh-host-webserver": "*",
     "@deepseek-ai/schemastery": "^3.18.1",
     "commander": "^15.0.0"
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
-    "@deepseek-ai/dsh": ">=0.1.7-rc.1",
+    "@deepseek-ai/dsh": "*",
     "react": "^18.2.0"
   },
   "peerDependenciesMeta": {

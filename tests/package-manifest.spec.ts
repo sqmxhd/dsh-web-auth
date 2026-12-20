@@ -10,12 +10,17 @@ import { join } from 'node:path'
  */
 describe('package manifest version gate', () => {
   const manifest = JSON.parse(readFileSync(join(import.meta.dirname, '..', 'package.json'), 'utf8')) as {
+    dependencies: Record<string, string>
     peerDependencies?: Record<string, string>
     peerDependenciesMeta?: Record<string, { optional?: boolean }>
   }
 
-  it('requires at least dsh 0.1.7-rc.1 without an upper bound', () => {
-    expect(manifest.peerDependencies?.['@deepseek-ai/dsh']).toBe('>=0.1.7-rc.1')
+  it('accepts any dsh host version', () => {
+    expect(manifest.peerDependencies?.['@deepseek-ai/dsh']).toBe('*')
+  })
+
+  it.each(['credentials', 'cmdline', 'host-webserver'])('leaves dsh-%s unrestricted', name => {
+    expect(manifest.dependencies[`@deepseek-ai/dsh-${name}`]).toBe('*')
   })
 
   it('marks the dsh peer optional (no package manager may auto-install the CLI)', () => {
